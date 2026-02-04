@@ -1,0 +1,192 @@
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 33px 32px 16px;
+}
+
+
+nav.header-l {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+}
+
+.header-l>img {
+    width: 18px;
+    height: 18px;
+}
+
+nav.header-l a {
+    text-decoration: none;
+    color: white;
+    padding: 9px 11px;
+}
+
+div.header-r {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+
+.profile img {
+    width: 48px;
+    height: 48px;
+    padding: 2px;
+    border-radius: 50%;
+    border: 1.5px solid var(--color-yellow);
+}
+
+/* menu nav */
+
+.menu-item a {
+    position: relative;
+    color: white;
+    text-decoration: none;
+    padding-bottom: 2px;
+    transition: color 0.3s;
+}
+
+.menu-item a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 2px;
+    width: 0;
+    background: var(--color-yellow);
+    transition: width 0.3s ease;
+}
+
+.menu-item a:hover,
+.menu-item a.active {
+    color: var(--color-yellow);
+}
+
+.menu-item a:hover::after,
+.menu-item a.active::after {
+    width: 100%;
+}
+
+.search {
+    min-width: 310px;
+    /* border: 1px solid red; */
+    background-color: #111;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    padding-left: 14px;
+    padding-right: 14px;
+    gap: 8px;
+}
+
+.search input {
+    border: none;
+    outline: none;
+    background-color: transparent;
+    color: white;
+    padding: 13px 0;
+    flex-grow: 1;
+}
+
+.notification {
+    position: relative;
+}
+
+.notification .red-circle {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: red;
+    border: 1.5px solid black;
+    position: absolute;
+    right: 2px;
+    top: 5px;
+}
+
+/* -------------------- */
+.search,
+.profile,
+.notification img {
+  transition: transform 0.2s ease;
+}
+
+.search:focus-within {
+  transform: scale(1.02);
+}
+
+.profile:hover,
+.notification img:hover {
+  transform: scale(1.1);
+}
+
+/* ========================= */
+/* 📲 TABLET */
+/* ========================= */
+@media (max-width: 1024px) {
+  header {
+    padding: 20px;
+  }
+
+  nav.header-l a {
+    font-size: 18px;
+  }
+
+  .search {
+    min-width: 240px;
+  }
+}
+
+/* mobile css */
+/* ========================= */
+/* 📱 MOBILE (0 – 640px) */
+/* ========================= */
+@media (max-width: 640px) {
+  header {
+    flex-direction: column;
+    gap: 16px;
+    padding: 16px;
+  }
+
+  nav.header-l {
+    order: 2;
+    overflow-x: auto;
+    gap: 16px;
+    scrollbar-width: none;
+  }
+
+  nav.header-l::-webkit-scrollbar {
+    display: none;
+  }
+
+  nav.header-l a {
+    font-size: 16px;
+    white-space: nowrap;
+  }
+
+  .header-r {
+    order: 1;
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .search {
+    width: 100%;
+    min-width: unset;
+    flex: 1;
+  }
+
+  .search input {
+    font-size: 14px;
+  }
+
+  .notification img {
+    width: 22px;
+  }
+
+  .profile {
+    width: 40px;
+    height: 40px;
+  }
+}

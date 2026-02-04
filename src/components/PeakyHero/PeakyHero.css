@@ -1,0 +1,128 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #0b0b0b;
+  font-family: "Times New Roman", serif;
+}
+
+.page {
+  display: flex;
+  justify-content: center;
+  padding: 80px 0;
+}
+
+.banner {
+  position: relative;
+  width: 1200px;
+  height: 430px;
+  background-size: cover;
+  background-position: center;
+  color: #eaeaea;
+}
+
+/* рамка */
+.frame {
+  position: absolute;
+  inset: 28px;
+  border: 1px solid rgba(255,255,255,.5);
+  pointer-events: none;
+}
+
+/* левый крупный текст */
+.left-text {
+  position: absolute;
+  left: 60px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 260px;
+  font-size: 12px;
+  line-height: 1.7;
+  opacity: .8;
+}
+
+/* подписи возле человека */
+.side-label {
+  position: absolute;
+  top: 80px;
+  font-size: 12px;
+  letter-spacing: .35em;
+  opacity: .7;
+}
+
+.side-label.left {
+  left: 50%;
+  transform: translateX(-260px);
+}
+
+.side-label.right {
+  left: 50%;
+  transform: translateX(160px);
+}
+
+/* кнопка */
+.trailer {
+  position: absolute;
+  right: 70px;
+  top: 90px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: none;
+  border: none;
+  color: #d4af37;
+  font-size: 13px;
+  letter-spacing: .2em;
+  cursor: pointer;
+}
+
+.trailer svg {
+  width: 16px;
+  height: 16px;
+  fill: #d4af37;
+}
+
+/* центр */
+.center {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+.man {
+  height: 520px;
+  z-index: 3;
+  transform: translateY(40px);
+}
+
+.smoke {
+  position: absolute;
+  bottom: -20px;
+  width: 720px;
+  opacity: .55;
+  z-index: 4;
+}
+
+/* заголовок */
+.title {
+  position: absolute;
+  bottom: 45px;
+  text-align: center;
+  z-index: 5;
+}
+
+.title span {
+  font-size: 12px;
+  letter-spacing: .25em;
+  opacity: .7;
+}
+
+.title h1 {
+  margin: 10px 0 0;
+  font-size: 46px;
+  letter-spacing: .3em;
+}
